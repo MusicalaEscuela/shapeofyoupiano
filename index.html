@@ -1,0 +1,231 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Musicala | Piano Lab - Shape of You</title>
+  <link rel="icon" type="image/png" href="logo.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="bg-glow glow-a"></div>
+  <div class="bg-glow glow-b"></div>
+
+  <header class="topbar">
+    <div class="brand">
+      <img class="logo-mark" src="logo.png" alt="Logo Musicala" />
+      <div>
+        <strong>Musicala</strong>
+        <span>Piano Lab</span>
+      </div>
+    </div>
+    <nav class="nav-pills">
+      <a href="#tutorial">Tutorial</a>
+      <a href="#entrenador">Entrenador</a>
+      <a href="#partitura">Partitura</a>
+      <a href="#piano">Piano</a>
+      <a href="#practica">Pr&aacute;ctica</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <span class="eyebrow">Tutorial interactivo para estudiantes</span>
+        <h1>Shape of You <span>en piano</span></h1>
+        <p>Aprende la base arm&oacute;nica y el patr&oacute;n de acompa&ntilde;amiento inspirado en la canci&oacute;n, con modo original en <b>Do sostenido menor</b> y versi&oacute;n f&aacute;cil en <b>Re menor</b>.</p>
+        <div class="hero-actions">
+          <button class="primary" data-scroll="#tutorial">Empezar tutorial</button>
+          <button class="secondary" data-scroll="#entrenador">Escuchar manos</button>
+        </div>
+      </div>
+      <div class="song-card">
+        <div class="disc"></div>
+        <h2>Objetivo de clase</h2>
+        <p>Tocar una progresi&oacute;n repetitiva con buen pulso, cambios limpios y groove estable.</p>
+        <div class="mini-grid">
+          <div><b>4</b><span>compases</span></div>
+          <div><b>2</b><span>manos</span></div>
+          <div><b>3</b><span>modos</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="control-panel" id="tutorial">
+      <div>
+        <h2>1. Escoge la tonalidad</h2>
+        <p>La original suena m&aacute;s cercana al tema comercial. La f&aacute;cil en Re menor evita varios sostenidos y conecta con la gu&iacute;a de clase de la imagen.</p>
+      </div>
+      <div class="mode-switch" role="tablist" aria-label="Selector de tonalidad">
+        <button class="mode active" data-key="csharp">Original: C#m</button>
+        <button class="mode" data-key="dminor">F&aacute;cil: Dm</button>
+      </div>
+    </section>
+
+    <section class="cards">
+      <article class="card accent">
+        <span class="card-kicker">Progresi&oacute;n</span>
+        <h3 id="progression-title">C#m &middot; F#m &middot; A &middot; B</h3>
+        <p id="progression-desc">Repite el ciclo de cuatro acordes. Mant&eacute;n cada acorde durante un comp&aacute;s.</p>
+      </article>
+      <article class="card">
+        <span class="card-kicker">Mano izquierda</span>
+        <h3 id="left-hand-title">Acordes / bajo</h3>
+        <p id="left-hand-desc">Escucha primero la mano izquierda para fijar la armon&iacute;a y el pulso.</p>
+      </article>
+      <article class="card">
+        <span class="card-kicker">Mano derecha</span>
+        <h3 id="right-hand-title">Melod&iacute;a corta</h3>
+        <p id="right-hand-desc">Practica la melod&iacute;a encima del acompa&ntilde;amiento, por compases separados.</p>
+      </article>
+    </section>
+
+    <section class="class-guide">
+      <div class="section-title">
+        <div>
+          <span class="eyebrow">Referencia r&aacute;pida</span>
+          <h2>Gu&iacute;a de clase en Re menor</h2>
+          <p>La imagen queda convertida en una tabla legible para practicar manos separadas y luego unirlas.</p>
+        </div>
+      </div>
+      <div class="guide-table" aria-label="Gu&iacute;a de acordes para Shape of You en Re menor">
+        <div class="guide-head">Izquierda</div>
+        <div class="guide-head">Derecha</div>
+        <div class="guide-cell"><b>Re + Fa + La</b><span>D &middot; F &middot; A</span></div>
+        <div class="guide-cell"><b>Re &middot; Fa &middot; Re</b><span>D &middot; F &middot; D</span></div>
+        <div class="guide-cell"><b>Re + Sol + Sib</b><span>D &middot; G &middot; Bb</span></div>
+        <div class="guide-cell"><b>Re &middot; Fa &middot; Re</b><span>D &middot; F &middot; D</span></div>
+        <div class="guide-cell"><b>Re + Fa + Sib</b><span>D &middot; F &middot; Bb</span></div>
+        <div class="guide-cell"><b>Re &middot; Fa &middot; Re</b><span>D &middot; F &middot; D</span></div>
+        <div class="guide-cell"><b>Do + Mi + Sol</b><span>C &middot; E &middot; G</span></div>
+        <div class="guide-cell"><b>Mi &middot; Re &middot; Do</b><span>E &middot; D &middot; C</span></div>
+      </div>
+    </section>
+
+    <section class="playback-lab" id="entrenador">
+      <div class="section-title">
+        <div>
+          <span class="eyebrow">Entrenador auditivo</span>
+          <h2>2. Escucha y practica por manos</h2>
+          <p>Elige un comp&aacute;s o toca toda la vuelta. Morado marca izquierda y azul marca derecha.</p>
+        </div>
+        <div class="play-status" id="playStatus">Listo para practicar</div>
+      </div>
+
+      <div class="trainer-grid">
+        <div class="current-measure">
+          <span class="card-kicker">Comp&aacute;s activo</span>
+          <h3 id="measureTitle">Comp&aacute;s 1: C#m</h3>
+          <div class="hand-lines">
+            <p><b>Izquierda:</b> <span id="leftNotesLabel">C#3 &middot; G#3</span></p>
+            <p><b>Derecha:</b> <span id="rightNotesLabel">C#4 &middot; E4 &middot; G#4</span></p>
+          </div>
+          <div class="measure-nav">
+            <button class="secondary small" id="prevMeasure">Anterior</button>
+            <button class="secondary small" id="nextMeasure">Siguiente</button>
+          </div>
+        </div>
+
+        <div class="play-controls">
+          <button class="primary" data-play="right">Escuchar derecha</button>
+          <button class="primary" data-play="left">Escuchar izquierda</button>
+          <button class="primary" data-play="both">Escuchar ambas</button>
+          <button class="secondary" data-play="all-right">Derecha seguida</button>
+          <button class="secondary" data-play="all-left">Izquierda seguida</button>
+          <button class="secondary" data-play="all">Ambas seguida</button>
+          <button class="secondary" id="stopPlayback">Detener</button>
+          <label class="loop-toggle"><input type="checkbox" id="loopMeasure"> Repetir comp&aacute;s activo</label>
+        </div>
+      </div>
+
+      <div class="measure-strip" id="measureStrip"></div>
+    </section>
+
+    <section class="score-lab" id="partitura">
+      <div class="section-title">
+        <div>
+          <span class="eyebrow">Apoyo visual</span>
+          <h2>3. Partitura de estudio</h2>
+          <p>Arriba est&aacute; la melod&iacute;a de mano derecha y abajo los acordes de mano izquierda. La partitura cambia con la tonalidad seleccionada.</p>
+        </div>
+      </div>
+      <div class="score-legend">
+        <span><i class="legend-dot right"></i> Mano derecha</span>
+        <span><i class="legend-dot left"></i> Mano izquierda</span>
+      </div>
+      <div class="score-wrap">
+        <div id="scoreContainer" class="score-render" role="img" aria-label="Partitura de estudio para ambas manos"></div>
+      </div>
+    </section>
+
+    <section class="lesson-layout">
+      <div class="panel">
+        <h2>4. Ruta de aprendizaje</h2>
+        <div class="steps" id="steps"></div>
+      </div>
+      <div class="panel practice-box" id="practica">
+        <h2>5. Entrenador de pr&aacute;ctica</h2>
+        <p>Marca cada paso cuando est&eacute; s&oacute;lido. No cuando "medio sali&oacute;"; que quede limpio antes de subir velocidad.</p>
+        <div class="tempo-row">
+          <label for="tempo">Tempo</label>
+          <input id="tempo" type="range" min="60" max="112" value="82">
+          <strong><span id="tempoValue">82</span> BPM</strong>
+        </div>
+        <div class="metronome">
+          <button id="metronomeBtn" class="primary small">Iniciar pulso</button>
+          <div class="beats" aria-label="Indicador de pulso">
+            <span></span><span></span><span></span><span></span>
+          </div>
+        </div>
+        <div class="checklist" id="checklist"></div>
+      </div>
+    </section>
+
+    <section class="piano-section" id="piano">
+      <div class="section-title">
+        <div>
+          <h2>6. Piano visual</h2>
+          <p>Haz clic en un acorde para ver sus notas iluminadas, o usa el entrenador para escucharlas.</p>
+        </div>
+        <div class="chord-buttons" id="chordButtons"></div>
+      </div>
+      <div class="piano-wrap">
+        <div class="piano" id="pianoKeys"></div>
+      </div>
+      <div class="note-strip">
+        <b>Acorde activo:</b> <span id="activeChord">C#m</span> &middot; <span id="activeNotes">C# E G#</span>
+      </div>
+    </section>
+
+    <section class="rhythm-lab">
+      <h2>7. Patr&oacute;n r&iacute;tmico sugerido</h2>
+      <p>Usa este patr&oacute;n como acompa&ntilde;amiento escolar. No es una transcripci&oacute;n oficial de la grabaci&oacute;n, es una gu&iacute;a did&aacute;ctica para tocar con flow.</p>
+      <div class="rhythm-grid">
+        <div class="rhythm-cell strong">1<br><span>grave</span></div>
+        <div class="rhythm-cell">&amp;<br><span>acorde</span></div>
+        <div class="rhythm-cell">2<br><span>silencio</span></div>
+        <div class="rhythm-cell">&amp;<br><span>acorde</span></div>
+        <div class="rhythm-cell strong">3<br><span>grave</span></div>
+        <div class="rhythm-cell">&amp;<br><span>acorde</span></div>
+        <div class="rhythm-cell">4<br><span>palma</span></div>
+        <div class="rhythm-cell">&amp;<br><span>acorde</span></div>
+      </div>
+    </section>
+
+    <section class="teacher-note">
+      <h2>Nota para profes Musicala</h2>
+      <p>Para estudiantes iniciales: usa solo bajo en mano izquierda y acorde bloqueado en mano derecha. Para intermedios: agrega inversi&oacute;n cercana y acentos. Para avanzados: que creen variaciones propias sobre la progresi&oacute;n.</p>
+    </section>
+  </main>
+
+  <footer>
+    <p>Musicala &middot; Escuela de Artes &middot; Recurso educativo interno</p>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/vexflow@4.2.2/build/cjs/vexflow.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
